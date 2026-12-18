@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <radialGradient id="sky" r="70%"><stop stop-color="#283464"/><stop offset="1" stop-color="#101328"/></radialGradient>
+    <linearGradient id="edge" x2=".6" y2="1"><stop stop-color="#fff6de"/><stop offset=".65" stop-color="#9cdcff"/><stop offset="1" stop-color="#9cdcff" stop-opacity=".55"/></linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="8"/></filter>
+    <pattern id="stars" width="167" height="124" patternUnits="userSpaceOnUse">
+      <g fill="#9cdcff"><circle cx="21" cy="75" r="2"/><circle cx="113" cy="60" r="1.2"/><circle cx="90" cy="98" r="2"/><circle cx="63" cy="19" r="1.4"/><circle cx="148" cy="9" r="1.2"/></g>
+    </pattern>
+  </defs>
+  <rect width="600" height="320" fill="url(#sky)"/>
+  <rect width="600" height="320" fill="url(#stars)" opacity=".47"/>
+  <g fill="none" stroke="#9cdcff" stroke-opacity=".16" transform="rotate(-19 300 160)">
+    <ellipse cx="300" cy="160" rx="235" ry="89"/><ellipse cx="300" cy="160" rx="262" ry="112"/>
+    <circle cx="300" cy="160" r="150"/><circle cx="300" cy="160" r="187"/>
+  </g>
+  <path fill="#9cdcff" d="M130 81q1 12 13 13-12 1-13 13-1-12-13-13 12-1 13-13M482 193q1 17 17 18-16 1-17 18-1-17-17-18 16-1 17-18M123 220q1 7 7 8-6 1-7 8-1-7-7-8 6-1 7-8"/>
+  <g fill="#151e38" stroke="url(#edge)" stroke-width="3">
+    <rect x="218" y="67" width="149" height="184" rx="14" transform="rotate(-13 292 159)" opacity=".5"/>
+    <rect x="230" y="71" width="148" height="185" rx="14" transform="rotate(11 304 163)" opacity=".8"/>
+    <rect x="224" y="65" width="152" height="185" rx="14"/>
+    <path d="M259 97h82M259 112h43M259 219h60" opacity=".65"/>
+    <path stroke="#a2e1ff" stroke-width="5" d="M166 170h84l13-18 19 38 18-58 14 45 12-23 9 16h98" fill="none" filter="url(#glow)"/>
+    <path stroke="white" stroke-width="3" d="M166 170h84l13-18 19 38 18-58 14 45 12-23 9 16h98" fill="none"/>
+    <circle cx="162" cy="170" r="5"/><circle cx="438" cy="170" r="5"/>
+    <circle cx="374" cy="85" r="27" fill="#24395c"/>
+    <path d="M374 74v22m-11-11h22" stroke="white" stroke-width="5"/>
+  </g>
+</svg>
