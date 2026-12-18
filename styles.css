@@ -232,6 +232,10 @@ h1 {
 .medal .icon { width: 54%; height: 54%; stroke-width: 1.2; }
 .award h3 { font-size: clamp(1.9rem, 3vw, 3rem); margin: .35rem 0 1rem; }
 .award div + div { max-width: 44rem; }
+.award .text-link { width: fit-content; min-height: 2.75rem; margin-top: .75rem; color: var(--green); text-decoration: underline; text-underline-offset: .22em; }
+.award .text-link:hover { color: var(--ink); }
+.challenge { margin-top: 1.4rem; background: linear-gradient(110deg,#e5ecfa,#e6f1e8); }
+.challenge .medal { color: var(--green); border-color: #12613f45; }
 .contact { text-align: center; background: linear-gradient(120deg,#ecf0fc,#dfefe4); border-radius: 2rem; margin: .7rem; }
 .contact h2 { font: 400 clamp(3.6rem, 7vw, 7rem)/1 var(--serif); margin-bottom: 1rem; }
 .email-row, .contact .socials { justify-content: center; }
