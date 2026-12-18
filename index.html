@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080b16">
+  <meta name="theme-color" content="#f8f8f3">
   <title>Debjit Das | AI &amp; Machine Learning Portfolio</title>
-  <meta name="description" content="Explore Debjit Das’s projects in computer vision, natural language processing and data science. Fourth-year B.Tech student at JIS University in Kolkata, India.">
-  <link rel="canonical" href="https://debjit11.github.io/Debjit.github.io/">
+  <meta name="description" content="Explore Debjit Das’s projects in computer vision, natural language processing and data science. Based in Kolkata, India.">
+  <link rel="canonical" href="https://debjit11.github.io/">
   <meta property="og:title" content="Debjit Das | AI &amp; Machine Learning">
-  <meta property="og:description" content="From Bengali clinical text to image classification, explore my AI and machine learning projects.">
+  <meta property="og:description" content="Explore my work in computer vision, recommendation systems and language processing.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://debjit11.github.io/Debjit.github.io/">
-  <meta property="og:image" content="https://debjit11.github.io/Debjit.github.io/assets/images/kolkata.webp">
-  <meta property="og:image:alt" content="Illustration of a student coding above Kolkata at sunset">
+  <meta property="og:url" content="https://debjit11.github.io/">
+  <meta property="og:image" content="https://debjit11.github.io/assets/images/debjit.webp">
+  <meta property="og:image:alt" content="Portrait of Debjit Das">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:creator" content="@DebjitDas929990">
   <link rel="icon" href="assets/icons/mark.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-serif-display.woff2" as="font" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script defer src="site.js"></script>
   <script type="application/ld+json">
@@ -26,8 +26,8 @@
       "mainEntity": {
         "@type": "Person",
         "name": "Debjit Das",
-        "url": "https://debjit11.github.io/Debjit.github.io/",
-        "image": "https://debjit11.github.io/Debjit.github.io/assets/images/debjit.webp",
+        "url": "https://debjit11.github.io/",
+        "image": "https://debjit11.github.io/assets/images/debjit.webp",
         "affiliation": {"@type": "CollegeOrUniversity", "name": "JIS University"},
         "sameAs": [
           "https://github.com/debjit11",
@@ -53,66 +53,118 @@
   </svg>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="header-inner">
       <a class="brand" href="#home" aria-label="Debjit Das home">
-        <img src="assets/icons/mark.svg" alt="" width="42" height="35">Debjit Das
+        <img src="assets/images/debjit.webp" alt="" width="40" height="40">
+        <span>Debjit Das<small>Portfolio</small></span>
       </a>
       <nav id="navigation" aria-label="Main">
         <a href="#home" aria-current="location">Home</a>
+        <a href="#projects">Projects</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
         <a href="#achievements">Achievements</a>
       </nav>
-      <a class="button talk" href="#contact"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg>Let’s Talk</a>
+      <div class="utilities">
+        <a class="button github" href="https://github.com/debjit11" target="_blank" rel="noopener noreferrer"><img src="assets/icons/github.svg" width="17" height="17" alt="">GitHub</a>
+        <a class="button primary talk" href="#contact">Connect</a>
+      </div>
       <button class="menu-toggle" aria-label="Open menu" type="button" aria-expanded="false" aria-controls="navigation" hidden>
         <span></span><span></span>
       </button>
     </div>
   </header>
   <main id="main">
-    <section id="home" class="hero" aria-labelledby="name">
-      <div class="sky" aria-hidden="true">
-        <img src="assets/images/kolkata.webp" width="1254" height="1254" alt="" fetchpriority="high">
-        <div class="starlight"></div>
-      </div>
+    <section class="hero" id="home" aria-labelledby="name">
+      <div class="orbits" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="container hero-inner">
         <div class="intro">
-          <p class="greeting">Hi, I’m <span class="wave" aria-hidden="true">👋</span></p>
-          <h1 id="name">Debjit Das<span>.</span></h1>
-          <p class="role">AI &amp; Machine Learning Enthusiast</p>
-          <p class="lead">I’m a fourth-year B.Tech student at <strong>JIS University</strong> building AI tools for image recognition and natural language processing.</p>
+          <p class="eyebrow">Computer vision · NLP · Data science</p>
+          <h1 id="name">Debjit Das</h1>
+          <p class="role">AI &amp; Machine Learning</p>
+          <p class="lead">I build models that recognize pets in photos, pick up on the tone of a post, and recommend movies based on what you already love.</p>
           <div class="actions">
-            <a href="#projects" class="button primary"><svg class="icon" aria-hidden="true"><use href="#folder"/></svg>View Projects</a>
+            <a href="#projects" class="button primary">Explore projects</a>
             <a href="assets/Debjit-Das-Resume.pdf" download class="button secondary" aria-label="Download resume (PDF)"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Resume</a>
           </div>
-          <div class="socials" role="group" aria-label="Social profiles">
+          <div class="credentials">
+            <a href="#achievements"><strong>CodeSprint 2.0 winner</strong><span>SIH Internal Hackathon</span></a>
+            <a href="#about"><strong>Computer Science &amp; Engineering</strong><span>JIS University · AI &amp; ML</span></a>
+          </div>
+        </div>
+        <figure class="portrait">
+          <img src="assets/images/debjit.webp" width="460" height="460" alt="Debjit Das" fetchpriority="high">
+          <figcaption>
+            <div><span class="eyebrow">Based in</span><strong>Kolkata, India</strong></div>
+            <time id="local-time"></time>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="container block projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-top">
+        <div><p class="eyebrow">Featured work</p><h2 id="projects-title">Selected projects</h2></div>
+        <a class="text-link" href="https://github.com/debjit11?tab=repositories" target="_blank" rel="noopener noreferrer"><img width="20" height="20" src="assets/icons/github.svg" alt="">All repositories</a>
+      </div>
+      <div class="project-grid">
+        <article class="project">
+          <div class="cover"><img src="assets/images/movie.svg" width="500" height="200" alt="" loading="lazy"></div>
+          <div class="project-copy">
+            <p class="eyebrow">Recommendation systems</p>
+            <h3><a href="https://github.com/debjit11/Movie-Recommender-System" target="_blank" rel="noopener noreferrer">Movie Recommender</a></h3>
+            <p>Pick a film and find similar titles. I used descriptions and movie metadata from the TMDB 5000 dataset to rank the closest matches.</p>
+            <ul class="tags"><li>Python</li><li>pandas</li><li>TMDB</li></ul>
+            <span class="text-link"><img width="18" height="18" src="assets/icons/github.svg" alt="">View on GitHub</span>
+          </div>
+        </article>
+        <article class="project">
+          <div class="cover"><img src="assets/images/petvision.svg" width="500" height="200" alt="" loading="lazy"></div>
+          <div class="project-copy">
+            <p class="eyebrow">Computer vision</p>
+            <h3><a href="https://github.com/debjit11/PetVision" target="_blank" rel="noopener noreferrer">PetVision</a></h3>
+            <p>Upload a photo to see whether it shows a cat or a dog. I trained a convolutional network in PyTorch and built an interactive Streamlit app.</p>
+            <ul class="tags"><li>PyTorch</li><li>Torchvision</li><li>Streamlit</li></ul>
+            <span class="text-link"><img width="18" height="18" src="assets/icons/github.svg" alt="">View on GitHub</span>
+          </div>
+        </article>
+        <article class="project">
+          <div class="cover"><img src="assets/images/sentiment.svg" width="500" height="200" alt="" loading="lazy"></div>
+          <div class="project-copy">
+            <p class="eyebrow">Natural language processing</p>
+            <h3><a href="https://github.com/debjit11/X-Sentiment-Analysis" target="_blank" rel="noopener noreferrer">X Sentiment Analysis</a></h3>
+            <p>I trained a classifier on tweets from Sentiment140. It converts words into numerical features and estimates whether a post sounds positive or negative.</p>
+            <ul class="tags"><li>Python</li><li>TF-IDF</li><li>Scikit-learn</li></ul>
+            <span class="text-link"><img width="18" height="18" src="assets/icons/github.svg" alt="">View on GitHub</span>
+          </div>
+        </article>
+      </div>
+      <details class="more">
+        <summary>More projects</summary>
+        <a href="https://github.com/debjit11/Car-Price-Predictor" target="_blank" rel="noopener noreferrer">Car Price Predictor <span>Regression</span></a>
+        <a href="https://github.com/debjit11/Brain-Tumor-Detection-Using-MRI" target="_blank" rel="noopener noreferrer">Brain MRI Classifier <span>Computer vision</span></a>
+        <a href="https://github.com/debjit11/lstm-next-word-predictor" target="_blank" rel="noopener noreferrer">Next Word Predictor <span>Language modeling</span></a>
+      </details>
+    </section>
+    <section class="container block about" id="about" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow">About me</p>
+        <h2 id="about-title">From Kolkata, with curiosity.</h2>
+        <div class="socials" role="group" aria-label="Social profiles">
             <a href="https://github.com/debjit11" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><img src="assets/icons/github.svg" alt="" width="23" height="23"></a>
             <a href="https://www.linkedin.com/in/debjit-das-7a028128a/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
             <a href="https://x.com/DebjitDas929990" aria-label="X" target="_blank" rel="noopener noreferrer"><img src="assets/icons/x.svg" alt="" width="20" height="20"></a>
             <a href="https://www.kaggle.com/debjitdas112" aria-label="Kaggle" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#kaggle"/></svg></a>
           </div>
-        </div>
-        <div class="hero-base">
-          <a class="scroll" href="#about"><span aria-hidden="true"></span>Scroll down</a>
-          <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Kolkata, India<time id="local-time"></time></p>
-        </div>
-      </div>
-    </section>
-
-    <section class="container block about" id="about" aria-labelledby="about-title">
-      <div class="photo">
-        <img src="assets/images/debjit.webp" width="460" height="460" alt="Debjit Das" loading="lazy">
       </div>
       <div class="about-copy">
-        <h2 id="about-title">About me<span>.</span></h2>
-        <p>I’m studying Computer Science and Engineering at JIS University, specializing in Artificial Intelligence and Machine Learning.</p>
-        <p>Some of my favorite projects start with a question. Can a model recognize a symptom in a Bengali sentence? Can it show a reader the passage behind an answer? Those questions led me to build MedBhasha and ScriptureLens AI.</p>
-        <p>I also work on data science and predictive analytics projects. Right now, I’m studying data structures and algorithms while building apps with deep learning models.</p>
+        <p>I study Computer Science and Engineering at JIS University, with a focus on AI and machine learning.</p>
+        <p>I like finding out where a model gets things wrong. A short post can be sarcastic, and two films can share a genre without feeling anything alike. Those details shape how I prepare data and test my ideas.</p>
+        <p>Right now, I’m practicing data structures and algorithms and exploring deep learning and predictive analytics.</p>
       </div>
     </section>
     <section class="container block skills" id="skills" aria-labelledby="skills-title">
-      <h2 id="skills-title">Skills &amp; tools<span>.</span></h2>
+      <h2 id="skills-title">Skills &amp; tools</h2>
       <div class="skills-grid">
         <div>
           <h3>Programming & data</h3>
@@ -143,64 +195,20 @@
         </div>
       </div>
     </section>
-    <section class="container block projects" id="projects" aria-labelledby="projects-title">
-      <div class="section-top">
-        <h2 id="projects-title">Selected projects<span>.</span></h2>
-        <a class="text-link" href="https://github.com/debjit11?tab=repositories" target="_blank" rel="noopener noreferrer"><img width="20" height="20" src="assets/icons/github.svg" alt="">All repositories</a>
-      </div>
-      <div class="project-grid">
-        <article class="project">
-          <div class="cover"><img alt="" loading="lazy" width="600" height="320" src="assets/images/medbhasha.svg"></div>
-          <div class="project-copy">
-            <p class="category">Natural language processing</p>
-            <h3><a href="https://github.com/debjit11/medbhasha-clinical-corpus" target="_blank" rel="noopener noreferrer">MedBhasha</a></h3>
-            <p>I fine-tuned BanglaBERT to pick out symptoms, medications, and diagnoses in Bengali clinical notes. The pipeline also groups similar notes for analysis.</p>
-            <ul class="tags"><li>BanglaBERT</li><li>Python</li><li>RAG</li></ul>
-            <span class="text-link"><img width="18" height="18" src="assets/icons/github.svg" alt="">View on GitHub</span>
-          </div>
-        </article>
-        <article class="project">
-          <div class="cover"><img alt="" loading="lazy" width="600" height="320" src="assets/images/petvision.svg"></div>
-          <div class="project-copy">
-            <p class="category">Computer vision</p>
-            <h3><a href="https://github.com/debjit11/PetVision" target="_blank" rel="noopener noreferrer">PetVision</a></h3>
-            <p>Upload a photo to see whether the model spots a cat or a dog. I trained a convolutional neural network from scratch and built a Streamlit app to try it out.</p>
-            <ul class="tags"><li>PyTorch</li><li>Torchvision</li><li>Streamlit</li></ul>
-            <span class="text-link"><img width="18" height="18" src="assets/icons/github.svg" alt="">View on GitHub</span>
-          </div>
-        </article>
-        <article class="project">
-          <div class="cover"><img alt="" loading="lazy" width="600" height="320" src="assets/images/scripture.svg"></div>
-          <div class="project-copy">
-            <p class="category">Generative AI</p>
-            <h3><a href="https://github.com/debjit11/ScriptureLens-AI" target="_blank" rel="noopener noreferrer">ScriptureLens AI</a></h3>
-            <p>Ask a question and compare answers across texts like the Bhagavad Gita and the Quran. The app retrieves relevant passages so readers can check each citation.</p>
-            <ul class="tags"><li>Gemma</li><li>LangChain</li><li>FAISS</li></ul>
-            <span class="text-link"><img width="18" height="18" src="assets/icons/github.svg" alt="">View on GitHub</span>
-          </div>
-        </article>
-      </div>
-      <details class="more">
-        <summary>More projects</summary>
-        <a href="https://github.com/debjit11/X-Sentiment-Analysis" target="_blank" rel="noopener noreferrer">X Sentiment Analysis <span>Text classification</span></a>
-        <a href="https://github.com/debjit11/Brain-Tumor-Detection-Using-MRI" target="_blank" rel="noopener noreferrer">Brain MRI Classifier <span>Computer vision</span></a>
-        <a href="https://github.com/debjit11/lstm-next-word-predictor" target="_blank" rel="noopener noreferrer">Next Word Predictor <span>Language modeling</span></a>
-      </details>
-    </section>
     <section class="container block achievements" id="achievements" aria-labelledby="awards-title">
-      <h2 id="awards-title">Achievements<span>.</span></h2>
+      <h2 id="awards-title">Achievements</h2>
       <div class="award">
         <div class="medal" aria-hidden="true"><svg class="icon"><use href="#cup"/></svg></div>
         <div>
-          <p class="category">First place</p>
+          <p class="eyebrow">First place</p>
           <h3>CodeSprint 2.0</h3>
-          <p>My team won the SIH Internal Hackathon with our AI-powered Smart Iron Dome prototype. It’s one of two hackathons where I’ve earned recognition.</p>
+          <p>My team, Storm Breaker, took first place at the SIH Internal Hackathon after 26 hours of building our AI-powered Smart Iron Dome prototype. It’s one of two hackathons where I’ve earned recognition.</p>
         </div>
       </div>
     </section>
     <section class="contact block" id="contact" aria-labelledby="contact-title">
       <div class="container">
-        <h2 id="contact-title">Let’s talk<span>.</span></h2>
+        <h2 id="contact-title">Let’s talk</h2>
         <p>Have a project in mind or a question about my work?</p>
         <div class="email-row">
           <a class="email" href="mailto:ddebjit421@gmail.com"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>ddebjit421@gmail.com</a>

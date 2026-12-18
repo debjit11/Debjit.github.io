@@ -31,6 +31,28 @@ header.addEventListener('focusout', event => {
 });
 matchMedia('(min-width: 62.01rem)').addEventListener('change', () => setMenu(false));
 
+// Keep section links usable without JavaScript and keep the root address clean.
+function showSection(target) {
+  target.tabIndex = -1;
+  target.focus({ preventScroll: true });
+  target.scrollIntoView({ block: 'start' });
+}
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (!link || event.defaultPrevented || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  const target = document.getElementById(link.hash.slice(1));
+  if (!target) return;
+  event.preventDefault();
+  showSection(target);
+});
+if (location.hash) {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target) {
+    history.replaceState(null, '', location.pathname + location.search);
+    window.addEventListener('load', () => showSection(target), { once: true });
+  }
+}
+
 // Select the section at the reading position, including short sections near the footer.
 function updateNav() {
   const readingLine = Math.max(innerHeight * .32, header.offsetHeight + 24);
@@ -92,14 +114,3 @@ if (navigator.clipboard?.writeText) {
     clearMessage = setTimeout(() => { statusLabel.textContent = ''; }, 3000);
   });
 }
-
-const stars = document.querySelector('.starlight');
-const field = document.createDocumentFragment();
-for (let i = 0; i < 54; i++) {
-  const point = document.createElement('span');
-  point.className = 'star';
-  point.style.cssText = 'left:' + (i * 37.31 % 64) + '%;top:' + (i * 43.77 % 95) +
-    '%;--size:' + (1 + i % 4 * .45) + 'px;--delay:-' + (i % 10) + 's';
-  field.append(point);
-}
-stars.append(field);
